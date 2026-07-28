@@ -98,8 +98,8 @@ window.STORE_CONFIG = {
 
     // روابط صفحات التواصل الاجتماعي (اترك الرابط فارغاً "" إذا كنت لا تريد إظهاره)
     socialLinks: {
-        instagram: "https://instagram.com/your_page",
-        facebook: "",
-        whatsapp: "" // رقم الهاتف المباشر أو رابط wa.me
+        instagram: "https://www.instagram.com/moha._.sebabti?igsh=NTQweDB5NGVwdTJ4",
+        facebook: "https://www.facebook.com/profile.php?id=100072589303180",
+        whatsapp: "+213779081293" // رقم الهاتف المباشر أو رابط wa.me
     }
 };
