@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login</title>
+    
+    <script type="importmap">
+        {
+            "imports": {
+                "firebase/app": "https://www.gstatic.com/firebasejs/10.8.1/firebase-app.js",
+                "firebase/firestore": "https://www.gstatic.com/firebasejs/10.8.1/firebase-firestore.js",
+                "firebase/auth": "https://www.gstatic.com/firebasejs/10.8.1/firebase-auth.js"
+            }
+        }
+    </script>
+
+    <script src="config.js"></script>
+    
+    <script type="module" src="app.js"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-login-body">
+
+    <div class="login-wrapper">
+        <div class="login-card">
+            
+            <div class="login-header">
+                <img src="" alt="Logo" class="store-logo hidden" data-store-logo>
+                <h1 class="store-name" data-store-name></h1>
+                <p class="admin-badge" data-i18n="adminControlPanel">لوحة التحكم للمسؤول</p>
+            </div>
+
+            <form id="admin-login-form" class="login-form">
+                
+                <div id="login-error-message" class="toast toast-danger hidden">
+                    </div>
+
+                <div class="form-group">
+                    <label for="login-email" data-i18n="emailLabel">البريد الإلكتروني</label>
+                    <input type="email" id="login-email" required placeholder="admin@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="login-password" data-i18n="passwordLabel">كلمة المرور</label>
+                    <input type="password" id="login-password" required placeholder="••••••••">
+                </div>
+
+                <button type="submit" id="login-submit-btn" class="btn btn-primary full-width">
+                    <span data-i18n="loginButton">تسجيل الدخول</span>
+                </button>
+            </form>
+
+            <div class="login-footer">
+                <a href="index.html" class="back-link" data-i18n="backToHome">العودة للمتجر الرئيسي</a>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
